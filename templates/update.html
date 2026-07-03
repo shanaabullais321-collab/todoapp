@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+ .update-btn{
+    display: flex;
+    flex-direction: row;
+    margin: 12px;
+    justify-content: center;
+ }
+ .mn-btn{
+        border: 2px solid grey;
+        max-width: 500px;
+        height: 10px;
+        padding: 10px;
+        border-radius: 10px;
+
+ }
+</style>
+<body>
+    <div class="update-btn">
+        <h1>Update</h1>
+    </div>
+    <div class="btn-m">
+    <form method="POST">
+        {% csrf_token %}
+        <div class="mn-btn">
+        <input type="text" placeholder="taskname" name="taskname" value="{{a.taskname}}">
+     <input type="date" id="" name="taskdate" value="{{a.date|date:'Y-m-d'}}">
+     <BUTTON>ADD</BUTTON>
+     </div>
+    </form>
+    </div>
+    
+</body>
+</html>
